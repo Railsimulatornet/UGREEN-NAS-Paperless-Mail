@@ -1,0 +1,56 @@
+{
+  "version": "1.0.1",
+  "tag": "v1.0.1",
+  "previous_tag": "v1.0.0",
+  "title": "Paperless-Mail v1.0.1",
+  "checksums_asset": false,
+  "unchanged_paths": [
+    "de/paperless-ngx/docker-compose.yaml",
+    "en/paperless-ngx/docker-compose.yaml",
+    "de/paperless-ngx/paperlessngx.env",
+    "en/paperless-ngx/paperlessngx.env"
+  ],
+  "assets": [
+    {
+      "previous": "paperless-ngx-community-Pack_Mail_de_v1.zip",
+      "name": "paperless-ngx-community-Pack_Mail_de_v1.0.1.zip",
+      "sha256": "bd552b99d5cfba9245d95415873e2f03ffb54a39117752b8aa32ae44664ee212",
+      "sources": {
+        "de/paperless-ngx/scripts/paperless-export_with_mail.sh": [
+          "paperless-export_with_mail.sh"
+        ],
+        "de/paperless-ngx/docker-compose.yaml": [
+          "docker-compose.yaml",
+          "docker-compose.yml"
+        ],
+        "de/paperless-ngx/paperlessngx.env": [
+          "paperlessngx.env"
+        ],
+        "de/UGREEN_Paperless-ngx_Anleitung_DE_v1.0.pdf": [
+          "UGREEN_Paperless-ngx_Anleitung_DE_v1.0.pdf"
+        ]
+      }
+    },
+    {
+      "previous": "paperless-ngx-community-Pack_Mail_en_v1.zip",
+      "name": "paperless-ngx-community-Pack_Mail_en_v1.0.1.zip",
+      "sha256": "01d71b9375da1152142fad5f14c56928da876bce55234b9cbe03fdd7cf17120c",
+      "readme": "README_EN.md",
+      "sources": {
+        "en/paperless-ngx/scripts/paperless-export_with_mail.sh": [
+          "paperless-export_with_mail.sh"
+        ],
+        "en/paperless-ngx/docker-compose.yaml": [
+          "docker-compose.yaml",
+          "docker-compose.yml"
+        ],
+        "en/paperless-ngx/paperlessngx.env": [
+          "paperlessngx.env"
+        ],
+        "en/UGREEN_Paperless-ngx_Guide_EN_v1.0.pdf": [
+          "UGREEN_Paperless-ngx_Guide_EN_v1.0.pdf"
+        ]
+      }
+    }
+  ]
+}
