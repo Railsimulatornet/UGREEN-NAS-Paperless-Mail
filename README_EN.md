@@ -1,8 +1,7 @@
 # Paperless Mail (UGREEN NAS)
 
-**v1.0.2 – Versionsanzeige korrigiert / Corrected version display:** Beide Export-Skripte melden jetzt die Paketversion. / Both export scripts now report the package version.
 
-**v1.0.1 – Skriptupdate / Script update:** Export-Aufbewahrung und Sonderzeichen in Mailberichten korrigiert. Compose und Konfigurationsvorlagen bleiben unverändert; die bestehenden PDF-Handbücher gelten weiter. Eigene `paperlessngx.env` und Daten behalten. / Corrected export retention and special characters in email reports. Compose and configuration templates are unchanged; the existing PDF manuals remain applicable. Keep your own `paperlessngx.env` and data.
+**v1.0.1 – Skriptupdate / Script update:** Export-Aufbewahrung und Sonderzeichen in Mailberichten korrigiert. Compose und Konfigurationsvorlagen bleiben unverändert; beide Skripte zeigen die Paketversion mit `--version` an. Eigene `paperlessngx.env` und Daten behalten. / Corrected export retention and special characters in email reports. Compose and configuration templates are unchanged; both scripts report the package version with `--version`. Keep your own `paperlessngx.env` and data.
 
 Die offenen Sicherheitsmeldungen der Herstellerimages bleiben bestehen. / Outstanding vulnerability reports in upstream images remain open.
 

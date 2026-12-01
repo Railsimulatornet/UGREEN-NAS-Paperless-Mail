@@ -1,5 +1,7 @@
 ## Changelog
-- Das Mail-Export-Skript zeigt auf Deutsch und Englisch die Paketversion 1.0.2 an.
+- Ungültige Einstellungen zur Aufbewahrung werden vor dem Export abgewiesen.
+- Sonderzeichen werden in Mailberichten korrekt dargestellt.
+- Beide Export-Skripte melden die Paketversion 1.0.1.
 
 ## Inhalt
 - Docker Compose + Konfiguration (Paperless-ngx)
