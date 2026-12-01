@@ -1,6 +1,6 @@
 #!/bin/bash
 # Paperless-ngx Export: document_exporter -> versioned ZIP exports + retention + optional email (Text + HTML)
-SCRIPT_VERSION="1.0.2"
+SCRIPT_VERSION="1.0.1"
 COPYRIGHT_LINE="Copyright Roman Glos $(date +%Y)"
 
 # UGREEN NAS Community Script (Roman Glos)
