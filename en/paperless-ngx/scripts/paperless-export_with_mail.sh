@@ -1,9 +1,9 @@
 #!/bin/bash
 # Paperless-ngx Export: document_exporter -> versioned ZIP exports + retention + optional email (Text + HTML)
-SCRIPT_VERSION="1.6"
+SCRIPT_VERSION="1.0.2"
 COPYRIGHT_LINE="Copyright Roman Glos $(date +%Y)"
 
-# UGREEN NAS Community Script (Roman Glos) – v1.3
+# UGREEN NAS Community Script (Roman Glos)
 #
 # Features:
 # - Central ENV file (paperlessngx.env) is automatically loaded
@@ -21,6 +21,11 @@ COPYRIGHT_LINE="Copyright Roman Glos $(date +%Y)"
 #   ENV_FILE=/volume2/docker/paperless-ngx/paperlessngx.env ./scripts/paperless-export_with_mail.sh
 
 set -Eeuo pipefail
+
+if [[ ${1:-} == --version ]]; then
+  printf '%s\n' "$SCRIPT_VERSION"
+  exit 0
+fi
 
 # =========================
 # Load central ENV file (optional)
