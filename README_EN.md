@@ -1,5 +1,10 @@
 # Paperless Mail (UGREEN NAS)
 
+**v1.0.1 – Skriptupdate / Script update:** Export-Aufbewahrung und Sonderzeichen in Mailberichten korrigiert. Compose und Konfigurationsvorlagen bleiben unverändert; die bestehenden PDF-Handbücher gelten weiter. Eigene `paperlessngx.env` und Daten behalten. / Corrected export retention and special characters in email reports. Compose and configuration templates are unchanged; the existing PDF manuals remain applicable. Keep your own `paperlessngx.env` and data.
+
+Die offenen Sicherheitsmeldungen der Herstellerimages bleiben bestehen. / Outstanding vulnerability reports in upstream images remain open.
+
+
 [![Quality](https://github.com/Railsimulatornet/UGREEN-NAS-Paperless-Mail/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/Railsimulatornet/UGREEN-NAS-Paperless-Mail/actions/workflows/quality.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
