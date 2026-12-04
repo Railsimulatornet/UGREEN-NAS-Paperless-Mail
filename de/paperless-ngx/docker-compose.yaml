@@ -20,7 +20,7 @@ services:
 
   # PostgreSQL Container
   db:
-    image: docker.io/library/postgres:18
+    image: docker.io/library/postgres:19
     container_name: Paperless-ngx-PostgreSQL
     restart: unless-stopped
     security_opt:
