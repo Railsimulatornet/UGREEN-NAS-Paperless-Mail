@@ -18,6 +18,10 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 3
+    # PostgreSQL-Hauptversionen mit Migration fuer beide Sprachfassungen vorbereiten.
+    ignore:
+      - dependency-name: library/postgres
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: pip
     directory: /.github/security
     schedule:
